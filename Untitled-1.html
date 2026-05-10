@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chota Devotee</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script&family=Lobster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<!-- HEADER -->
+<header>
+<nav>
+
+<div class="logo-section signture">
+<img src="lpgo.pnj.jpeg" alt="logo">
+<h1>CHOTA DEVOTEE</h1>
+</div>
+
+<input type="checkbox" id="click">
+<label for="click" class="menu-btn">☰</label>
+
+<ul>
+<li><a class="active" href="#">Home</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- MAIN -->
+<div class="inner_wrapper">
+
+<!-- LEFT -->
+<div class="left">
+
+<div class="box">
+<div class="video-thumbnail" id="video1">
+<img src="https://img.youtube.com/vi/xSp2RZhOpTc/0.jpg">
+<div class="play-btn">▶</div>
+</div>
+</div>
+
+<div class="box">
+<div class="video-thumbnail" id="video2">
+<img src="https://img.youtube.com/vi/eM9uCJvys7c/0.jpg">
+<div class="play-btn">▶</div>
+</div>
+</div>
+
+<div class="box">
+<div class="video-thumbnail" id="video3">
+<img src="https://img.youtube.com/vi/WdAbhrC3L_k/0.jpg">
+<div class="play-btn">▶</div>
+</div>
+</div>
+
+</div>
+
+<!-- RIGHT -->
+<div class="right">
+<div class="box">
+<h2 class="mission-title">Our Mission</h2>
+<p class="mission-text">
+To deliver the message of Sri Chaitanya Mahaprabhu and our guru varga, our acharyas and preach under their guidance. This is our first step and first channel.
+</p>
+</div>
+
+<div class="box"><h2 style="font-family: Verdana, Geneva, Tahoma, sans-serif; color: aliceblue;">Janki Didi Bhajans:</h2><p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 1.35rem; color: antiquewhite;">We collected all the kirtans sung by senoir disiple of srila bhakti vedant narayan goswami maharaj .srila gurudev use to listen her kirtans and very like her kirtans <br style="font-size: 10px;" > <button style="height:30px;width:550px; color: antiquewhite;"><a href="http://127.0.0.1:3000/jankididikirtan.html?vscode-livepreview=true">click here for bhajans</a></button></p></div>
+<div class="box"></div>
+<div class="box"></div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<h2>Follow us on</h2>
+<h3><a href="https://www.youtube.com" target="_blank">YouTube</a></h3>
+<h1 class="signture">Chota Devotee</h1>
+</footer>
+</div>
+
+<!-- JS -->
+<script>
+document.getElementById("video1").onclick = function () {
+this.innerHTML = `<iframe width="100%" height="100%" 
+src="https://www.youtube.com/embed/xSp2RZhOpTc?autoplay=1"
+frameborder="0" allow="autoplay" allowfullscreen></iframe>`;
+};
+
+document.getElementById("video2").onclick = function () {
+this.innerHTML = `<iframe width="100%" height="100%" 
+src="https://www.youtube.com/embed/eM9uCJvys7c?autoplay=1"
+frameborder="0" allow="autoplay" allowfullscreen></iframe>`;
+};
+
+document.getElementById("video3").onclick = function () {
+this.innerHTML = `<iframe width="100%" height="100%" 
+src="https://www.youtube.com/embed/WdAbhrC3L_k?autoplay=1"
+frameborder="0" allow="autoplay" allowfullscreen></iframe>`;
+};
+</script>
+
+</body>
+</html>

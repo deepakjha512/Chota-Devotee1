@@ -1,0 +1,99 @@
+.nav{
+    height:auto;
+    width: 100%;
+    border-radius: 20px;
+    padding: 20px;
+    overflow: hidden;
+    z-index: 1;
+    position: relative;
+    min-height: 200px;
+}
+.nav::before{
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border-radius: 45px;
+    background: linear-gradient(45deg,
+        rgb(126, 7, 90),
+        rgb(248, 171, 70),
+        yellow,
+        rgb(134, 4, 146),
+        blue,
+        violet
+    );
+    background-size: 300%;
+    z-index: -1;
+    animation: borderMove 6s linear infinite;
+}
+
+/* animation */
+@keyframes borderMove {
+    0% {background-position: 0%;}
+    100% {background-position: 300%;}
+}
+
+
+.name{
+    justify-content:left;
+    color: rgb(182, 7, 65);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(20px,5vw,28px);
+    letter-spacing: 1px;
+}
+.bio{
+color: white;
+font-family: Verdana, sans-serif;
+padding: 10px 0px 20px 0px ;
+line-height: 1.4;
+font-size: clamp(14px,3vw,18px);
+z-index: 2;
+}
+.braj{
+    padding: 20px;
+    background:rgb(110,6,75,0.5);
+    backdrop-filter: blur(8px);
+    padding: 15px;
+    border-radius: 15px;
+    color: wheat;
+    width: 100%;
+    max-width: 400px;
+
+}
+.songs{padding: 50px;
+    width:100%;
+    min-height: 100vh;
+    background-image: url(braj.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+@media (max-width: 600px){
+
+    .nav{
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .bio{
+        line-height: 1.6;
+    }
+
+    .songs{
+        padding: 15px;
+    }
+
+    .braj{
+        padding: 12px;
+    }
+}
+    
+    
+

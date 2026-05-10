@@ -1,0 +1,188 @@
+/* WRAPPER */
+.wrapper {
+    max-width: 1000px;
+    margin: 5px auto;
+    border: 1px solid red;
+}
+
+/* NAVBAR */
+nav {
+    height: 100px;
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-section img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+.logo-section img:hover {
+    transform: scale(1.5);
+}
+
+.logo-section h1 {
+    font-size: 22px;
+}
+
+/* MENU */
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background: red;
+    color: white;
+    border-radius: 5px;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 1100;}
+
+#click {
+    display: none;
+}
+
+/* MAIN */
+.inner_wrapper {
+    display: flex;
+}
+
+/* LEFT */
+.left {
+    width: 25%;
+    border-right: 2px solid gold;
+}
+
+.left .box {
+    height: 120px;
+    border-bottom: 2px solid wheat;
+}
+
+/* RIGHT */
+.right {
+    width: 75%;
+}
+
+.right .box {
+    height: 200px;
+    background: #9b3050;
+    border-bottom: 2px solid wheat;
+    padding: 10px;
+}
+
+/* MISSION TEXT */
+.mission-title {
+    color: white;
+}
+
+.mission-text {
+    color: antiquewhite;
+    font-family: Verdana;
+}
+
+/* VIDEO */
+.video-thumbnail {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PLAY BUTTON */
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    color: white;
+    background: rgba(0,0,0,0.6);
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+/* FOOTER */
+footer {
+    background-color: blanchedalmond;
+    padding: 20px;
+    text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 940px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        position: fixed;
+        top: 100px;
+        left: -1000%;
+        background: #411221;
+        height: 100vh;
+        width: 100%;
+        display: block;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    #click:checked ~ ul {
+        left: 0;
+    }
+
+    nav ul li {
+        margin: 40px 0;
+    }
+
+    nav ul li a {
+        font-size: 22px;
+        color: white;
+    }
+
+    .inner_wrapper {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+}
